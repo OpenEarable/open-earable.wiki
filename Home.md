@@ -1,1 +1,1 @@
-Welcome to the open-earable wiki!
+Welcome to the OpenEarable wiki! This wiki is under construction.
